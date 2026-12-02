@@ -51,7 +51,7 @@
                 "open_issues": 67,
                 "owner": "prakhar1989",
                 "repo": "awesome-courses",
-                "stars": 73289,
+                "stars": 73329,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -88,7 +88,7 @@
             "open_issues": 100,
             "owner": "indy256",
             "repo": "codelibrary",
-            "stars": 2028,
+            "stars": 2029,
             "topics": [
               "algorithm",
               "cpp",
@@ -186,7 +186,7 @@
             "open_issues": 0,
             "owner": "ngthanhtrung23",
             "repo": "ACM_Notebook_new",
-            "stars": 475,
+            "stars": 476,
             "topics": []
           },
           "first_seen": "2026-08-29T01:44:56.657Z"
@@ -394,11 +394,11 @@
                 "id": 41793121,
                 "language": "Python",
                 "license": "CC0-1.0",
-                "last_commit": "2026-11-23T10:09:14Z",
-                "open_issues": 3,
+                "last_commit": "2026-12-01T10:22:48Z",
+                "open_issues": 0,
                 "owner": "rossant",
                 "repo": "awesome-math",
-                "stars": 17023,
+                "stars": 17032,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -425,7 +425,7 @@
                 "open_issues": 285,
                 "owner": "fffaraz",
                 "repo": "awesome-cpp",
-                "stars": 74714,
+                "stars": 74736,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -456,10 +456,10 @@
                 "language": null,
                 "license": "CC-BY-SA-4.0",
                 "last_commit": "2026-09-23T10:50:49Z",
-                "open_issues": 58,
+                "open_issues": 59,
                 "owner": "akullpp",
                 "repo": "awesome-java",
-                "stars": 49679,
+                "stars": 49686,
                 "topics": [
                   "awesome",
                   "awesome-list"
@@ -483,7 +483,7 @@
                 "open_issues": 67,
                 "owner": "prakhar1989",
                 "repo": "awesome-courses",
-                "stars": 73289,
+                "stars": 73329,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -506,10 +506,10 @@
                 "language": "Python",
                 "license": "CC-BY-4.0",
                 "last_commit": "2026-11-30T19:27:03Z",
-                "open_issues": 143,
+                "open_issues": 148,
                 "owner": "EbookFoundation",
                 "repo": "free-programming-books",
-                "stars": 402774,
+                "stars": 403042,
                 "topics": [
                   "books",
                   "education",
@@ -543,7 +543,7 @@
                 "open_issues": 48,
                 "owner": "DopplerHQ",
                 "repo": "awesome-interview-questions",
-                "stars": 85842,
+                "stars": 85858,
                 "topics": [
                   "android-interview-questions",
                   "angularjs-interview-questions",
@@ -573,7 +573,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T08:31:26.245Z",
+    "last_updated": "2026-12-02T15:06:49.875Z",
     "original_repository_info": {
       "archived": false,
       "description": ":gem: A curated list of awesome Competitive Programming, Algorithm and Data Structure resources",
@@ -585,7 +585,7 @@
       "open_issues": 30,
       "owner": "lnishan",
       "repo": "awesome-competitive-programming",
-      "stars": 14427,
+      "stars": 14429,
       "topics": [
         "algorithm",
         "awesome",
